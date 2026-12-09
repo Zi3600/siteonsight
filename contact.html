@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | SiteOnSight</title>
+<meta name="description" content="Get in touch with SiteOnSight: ask a question, show interest or sign up as a student volunteer or entrepreneur.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SiteOnSight">
+<meta property="og:title" content="Contact | SiteOnSight">
+<meta property="og:description" content="Get in touch with SiteOnSight: ask a question, show interest or sign up as a student volunteer or entrepreneur.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SiteOnSight">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css?v=1796770003">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" aria-label="SiteOnSight"><img src="logo.png" alt="SiteOnSight"></a>
+  <span class="bar" aria-hidden="true"></span>
+  <span>IT-student society</span>
+</nav>
+
+<main class="page">
+  <h1 id="pageTitle" data-i="l_contact">Contact</h1>
+
+  <section id="signup" class="step" hidden>
+    <div class="slider">
+      <div class="track" id="track">
+
+        <div class="slide">
+          <h1 class="q" data-i="sg1h">Wat wij jouw zaak aanbieden</h1>
+          <p class="sub" data-i="sg1">Een volledig ontwikkelde website, zonder financiële last.</p>
+          <p class="box dark" data-i="sg1d">Wij rekenen <b>geen enkele euro</b> aan voor het bouwen van jouw website.</p>
+          <h2 class="q q-offer" data-i="sg1oh">Wat jij ons aanbiedt</h2>
+          <ul class="offer">
+            <li data-i="sg1o1">Respect voor onze tijd</li>
+            <li data-i="sg1o2">Volledige medewerking</li>
+            <li data-i="sg1o3">Je wordt geselecteerd, niet gegarandeerd</li>
+            <li data-i="sg1o4">Wie het meest nodig heeft, komt eerst</li>
+          </ul>
+          <button type="button" class="btn solid" data-go="1" data-i="sg1b">Ja, ik ga mee</button>
+        </div>
+
+        <div class="slide">
+          <h2 class="q" data-i="sg2h">Past dit bij jou?</h2>
+          <p class="sub" data-i="sg2">We richten ons op wie onze dienst nodig heeft. We hebben enkel een bevestiging van jou nodig.</p>
+          <img class="pic" src="money.jpg" alt="">
+          <p class="q2" data-i="sg2q">Ik doe NIET aan high-ticket sales vanaf 250 euro.</p>
+          <p class="box" data-i="sg2d"><b>High-ticket sales</b> is het verkopen van dure producten of diensten met een hoog prijskaartje.</p>
+          <div class="choices">
+            <button type="button" class="btn solid" data-go="2" data-i="sg2y">Klopt</button>
+            <button type="button" class="btn small" data-go="high" data-i="sg2n">Ik doe aan high-ticket sales</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <h2 class="q" data-i="sg3h">Wat voor zaak heb je?</h2>
+          <input type="text" id="biz" data-ip="sg3p" maxlength="120" autocomplete="organization-title">
+          <button type="button" class="btn solid" data-go="3" data-i="sg_next">Volgende</button>
+        </div>
+
+        <div class="slide">
+          <h2 class="q" data-i="sg3bh">Wanneer ben je met deze zaak gestart?</h2>
+          <input type="text" id="started" data-ip="sg3bp" maxlength="60">
+          <button type="button" class="btn solid" data-go="4" data-i="sg_next">Volgende</button>
+        </div>
+
+        <div class="slide">
+          <h2 class="q" id="scaleLabel" data-i="sg3ch">Hoe belangrijk is een website voor jouw zaak?</h2>
+          <p class="sub" data-i="sg3c">1 = niet echt, 10 = absolute prioriteit</p>
+          <div class="scale" id="scale" role="radiogroup" aria-labelledby="scaleLabel">
+            <button type="button" role="radio" aria-checked="false" data-val="1">1</button>
+            <button type="button" role="radio" aria-checked="false" data-val="2">2</button>
+            <button type="button" role="radio" aria-checked="false" data-val="3">3</button>
+            <button type="button" role="radio" aria-checked="false" data-val="4">4</button>
+            <button type="button" role="radio" aria-checked="false" data-val="5">5</button>
+            <button type="button" role="radio" aria-checked="false" data-val="6">6</button>
+            <button type="button" role="radio" aria-checked="false" data-val="7">7</button>
+            <button type="button" role="radio" aria-checked="false" data-val="8">8</button>
+            <button type="button" role="radio" aria-checked="false" data-val="9">9</button>
+            <button type="button" role="radio" aria-checked="false" data-val="10">10</button>
+          </div>
+          <button type="button" class="btn solid" data-go="5" data-i="sg_next">Volgende</button>
+        </div>
+
+        <div class="slide">
+          <form id="signupForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="hidden" name="type" value="inschrijving bedrijf">
+            <input type="hidden" name="_subject" value="SiteOnSight — inschrijving bedrijf">
+            <input type="hidden" name="high_ticket" value="nee">
+            <input type="hidden" name="business" id="bizOut">
+            <input type="hidden" name="started" id="startedOut">
+            <input type="hidden" name="website_priority" id="priorityOut">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+            <h2 class="q" data-i="sg4h">Wat is je plan?</h2>
+            <div class="opts">
+              <label><input type="radio" name="plan" value="info" checked> <span data-i="sg4a">Mensen mijn zaak laten ontdekken (info/esthetische site)</span></label>
+              <label><input type="radio" name="plan" value="services"> <span data-i="sg4b">Ik bied diensten aan</span></label>
+              <label><input type="radio" name="plan" value="products"> <span data-i="sg4c">Ik bied producten aan (webshop)</span></label>
+            </div>
+            <h2 class="q" data-i="sg5h">Wat is je e-mailadres?</h2>
+            <input type="email" name="email" data-ip="c_email" required autocomplete="email">
+            <p class="notice" data-i="c_priv">Door dit formulier te versturen ga je akkoord met onze <a href="privacy.html">privacyverklaring</a>.</p>
+            <button type="submit" class="btn solid" data-i="c_send">Verzenden</button>
+            <p id="signupStatus" class="sub" role="status"></p>
+          </form>
+        </div>
+
+        <div class="slide" id="doneSlide">
+          <h2 class="q" data-i="sg6h">Verstuurd. We mailen je binnen een week terug.</h2>
+          <img class="pic" src="mailbox.jpg" alt="">
+          <a class="btn solid" href="inschrijven.html#volgende" data-i="sg6b">Leer meer over wat volgt</a>
+        </div>
+
+        <div class="slide" id="highSlide">
+          <h2 class="q" data-i="sgx_h">Bedankt dat je ons overwoog.</h2>
+          <img class="pic" src="laughing.jpg" alt="">
+          <p class="sub" data-i="sgx">We willen dat zaken slagen, maar we kunnen geen bedrijven met dure verkoop laten floreren op onze gulle dienst terwijl anderen in nood er beter van worden. Wij sturen je graag door naar de beste studentondernemers die we kennen, zodat je toch de site krijgt die je wil, aan prijzen die bij je zaak passen.</p>
+          <a class="btn solid" href="forward.html" data-i="sgx_b">Stuur me door</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <form id="general" class="step" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-ajax>
+    <input type="hidden" name="type" value="contact">
+    <input type="hidden" name="_subject" value="SiteOnSight — contact">
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+    <input type="text" name="name" data-ip="c_name" autocomplete="name">
+    <input type="email" name="email" data-ip="c_email" required autocomplete="email">
+    <textarea name="message" rows="5" data-ip="c_msg" required></textarea>
+    <p class="notice" data-i="c_priv">Door dit formulier te versturen ga je akkoord met onze <a href="privacy.html">privacyverklaring</a>.</p>
+    <button type="submit" class="btn solid" data-i="c_send">Verzenden</button>
+    <p class="status sub" role="status"></p>
+  </form>
+
+  <p class="links"><a href="index.html" data-i="l_back">Terug</a></p>
+</main>
+
+<script src="script.js?v=1796770003"></script>
+<script src="contact.js?v=1796770003"></script>
+<script src="form.js?v=1796770003"></script>
+</body>
+</html>
