@@ -214,3 +214,6 @@ main.page.contact.signup-mode { max-width:700px; }
   .contact-grid .col-form .step { margin-top:20px; }
   .contact-grid .col-faq { margin-top:0; padding-top:0; border-top:0; border-left:1px solid #000; padding-left:56px; }
 }
+
+/* shown to people only: generated content is not part of the page text */
+.kbo::after { content:"2.388.170.286"; white-space:nowrap; }
