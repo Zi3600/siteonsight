@@ -90,7 +90,7 @@ main > h1 { margin-top:48px; padding-top:40px; border-top:1px solid #000; }
 .choices { display:flex; gap:12px; justify-content:center; margin-top:20px; flex-wrap:wrap; }
 .btn { font:inherit; font-size:22px; font-weight:700; text-transform:uppercase; padding:12px 28px; background:#fff; color:#000; border:1px solid #000; cursor:pointer; }
 .btn:hover, .btn.solid { background:#000; color:#fff; }
-form input[type=text], form input[type=email], form textarea { width:100%; font:inherit; font-size:18px; padding:12px; margin-top:12px; border:1px solid #000; border-radius:0; background:#fff; }
+form input[type=text], form input[type=email], form input[type=tel], form textarea { width:100%; font:inherit; font-size:18px; padding:12px; margin-top:12px; border:1px solid #000; border-radius:0; background:#fff; }
 form fieldset { border:0; margin-top:16px; text-align:left; }
 form legend { font-style:italic; text-transform:uppercase; }
 form label { margin-right:20px; }
@@ -158,6 +158,18 @@ a.btn { display:inline-block; text-decoration:none; }
 .slide input[type=text] { width:100%; font:inherit; font-size:18px; padding:12px; margin-top:16px; border:1px solid #000; border-radius:0; background:#fff; }
 @media (prefers-reduced-motion:reduce) { .track { transition:none; } }
 .on { text-transform:lowercase; }
+.btn.big { font-size:32px; padding:22px 44px; }
+.checks { margin-top:24px; text-align:left; }
+.chk { display:flex; align-items:flex-start; gap:14px; margin:0 0 12px; padding:14px 16px; border:1px solid #000; font-size:18px; cursor:pointer; position:relative; }
+.chk input { position:absolute; opacity:0; width:1px; height:1px; }
+.chk .tick { flex:none; width:26px; height:26px; border:2px solid #000; background:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; line-height:1; }
+.chk input:checked + .tick { background:#fff; color:#000; }
+.chk input:checked + .tick::after { content:"✓"; }
+.chk .tick.round { border-radius:50%; }
+.chk input[type=radio]:checked + .tick::after { content:""; width:12px; height:12px; border-radius:50%; background:#000; }
+.chk:has(input:checked) { background:#000; color:#fff; }
+.chk input:focus-visible + .tick { outline:3px solid #000; outline-offset:3px; }
+.btn:disabled, .btn:disabled:hover { background:#e4e4e4; color:#8a8a8a; border-color:#e4e4e4; cursor:not-allowed; }
 .btn.small { font-size:15px; padding:8px 16px; font-weight:400; }
 
 /* landing */
@@ -173,4 +185,32 @@ nav.bare { min-height:44px; }
 .gate .btn { flex:1; font-size:26px; padding:22px 12px; }
 @media (max-width:560px) { .gate { flex-direction:column; } }
 .photo + h1 { margin-top:24px; padding-top:0; border-top:0; }
+/* pricing */
+.plans { display:grid; grid-template-columns:1fr; gap:16px; margin-top:28px; text-align:left; }
+@media (min-width:640px) { .plans { grid-template-columns:1fr 1fr; } }
+.plans.one { grid-template-columns:1fr; max-width:520px; margin-left:auto; margin-right:auto; }
+.plan .then { margin-top:8px; font-size:18px; font-weight:700; }
+.plan { border:1px solid #000; padding:24px 20px; }
+.plan.feat { background:#000; color:#fff; }
+.plan h2 { font-size:22px; text-transform:uppercase; font-weight:700; }
+.plan .price { margin-top:6px; font-size:44px; line-height:1; font-style:italic; font-weight:700; }
+.plan .price span { font-size:28px; vertical-align:top; }
+.plan .price small { font-size:16px; font-weight:400; font-style:normal; text-transform:uppercase; }
+.plan ul { list-style:none; margin-top:16px; }
+.plan li { counter-increment:none; margin:0; padding:8px 0; border-top:1px solid currentColor; font-size:17px; }
+.plan li::before { content:"✓ "; font-weight:700; }
 .photo.student { object-position:50% 22%; }
+
+/* contact + faq layout */
+main.page.contact { max-width:1200px; }
+main.page.contact.signup-mode { max-width:700px; }
+.contact-grid { display:block; }
+.contact-grid .col-faq { margin-top:56px; padding-top:32px; border-top:1px solid #000; text-align:left; }
+.contact-grid .col-faq .faq-title { font-size:34px; font-style:italic; text-transform:uppercase; font-weight:700; margin-bottom:8px; }
+.contact-grid .col-form { text-align:center; }
+@media (min-width:900px) {
+  .contact-grid { display:grid; grid-template-columns:minmax(320px,420px) minmax(0,1fr); gap:72px; align-items:start; }
+  .contact-grid .col-form { text-align:left; position:sticky; top:24px; }
+  .contact-grid .col-form .step { margin-top:20px; }
+  .contact-grid .col-faq { margin-top:0; padding-top:0; border-top:0; border-left:1px solid #000; padding-left:56px; }
+}
