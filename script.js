@@ -365,7 +365,6 @@
   foot.className = "site";
   foot.innerHTML = '<img class="flogo" src="' + base + 'logo.png" alt="SiteOnSight">' +
     '<a href="mailto:info@SiteOnSight.be">info@SiteOnSight.be</a>' +
-    '<span>IT-student society</span>' +
     '<span data-i="f_loc">Verspreid over Europa</span>' +
     '<a href="' + base + 'privacy.html" data-i="f_priv">Privacyverklaring</a>' +
     '<a href="' + base + 'contact.html" data-i="f_faq">Contact</a>';
